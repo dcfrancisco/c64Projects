@@ -1,0 +1,13 @@
+Output dir: /Users/dannyfrancisco/codes/temp/hello/bin
+parsing
+flex pass 1
+flex pass 2
+Output pass
+Writing prg file: hello.prg
+
+Memory Map
+----------
+Default-segment:
+  $c000-$c01c Unnamed
+
+Writing Symbol file: hello.sym
