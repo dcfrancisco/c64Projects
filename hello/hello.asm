@@ -1,4 +1,7 @@
-        * = $c000
+        BasicUpstart2(start)
+        .encoding "petscii_upper"
+
+start:
         ldx #$00
 loop:
         lda message, x
@@ -9,5 +12,5 @@ loop:
 done:
         rts
 message:
-        .text "Hello, World!"
+        .text "HELLO WORLD"
         .byte 0
